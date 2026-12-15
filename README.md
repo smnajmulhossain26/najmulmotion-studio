@@ -13,6 +13,8 @@
 
 https://github.com/user-attachments/assets/5e83fc89-0292-4437-bc98-07b8d016734f
 
+🎬 Story demo (2:59): [Dui Bondhu, Ek Beton](examples/story-01/najmulmotion-story-01-720p.mp4) — full animated money-habit story made with NajmulMotion.
+
 
 **One open-source framework that turns a story into a finished animation video** — scenes, locked character sheets, voiceover, lip-sync, frame-by-frame character animation, captions and final render, all from code. **v1.1.0 adds every practical animation type**: 2D rig cartoons, whiteboard, kinetic typography, motion graphics, Rive, PixiJS particles, and real 3D scenes with Three.js / React Three Fiber / Babylon.js.
 
