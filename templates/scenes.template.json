@@ -1,0 +1,15 @@
+{
+  "title": "My Story",
+  "language": "bn",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "characters": {
+    "hero": {"skin": "#f2c29b", "hair": "#1c1c22", "shirt": "#0e7c66", "pants": "#22304a", "outline": "#14213d", "headR": 62, "torsoW": 118, "torsoH": 150, "armLen": 104, "legLen": 118}
+  },
+  "scenes": [
+    {"id": 1, "beat": "Hook", "background": "village-morning", "characters": ["hero"],
+     "dialogue": [{"speaker": "hero", "line": "কখনো কি ভাবতে পেরেছেন..."}],
+     "camera": "slow-zoom-in", "caption": "কখনো কি ভাবতে পেরেছেন..."}
+  ]
+}
