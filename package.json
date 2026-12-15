@@ -1,0 +1,29 @@
+{
+  "name": "najmulmotion-studio",
+  "version": "1.0.0",
+  "description": "NajmulMotion Studio — open-source animation video production framework: story to scenes to character sheets to voiceover to lip-sync to frame-by-frame Remotion/GSAP animation to ffmpeg render.",
+  "license": "MIT",
+  "author": "SM Najmul Hossain",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "demo": "remotion render src/index.ts NajmulMotionDemo examples/demo/najmulmotion-demo.mp4 --codec=h264 --crf=20",
+    "check": "node scripts/check-tools.mjs"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-bengali": "^5.3.1",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/media": "^4.0.0",
+    "animejs": "^4.0.0",
+    "gsap": "^3.12.5",
+    "lottie-web": "^5.12.2",
+    "motion": "^11.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.6.0"
+  }
+}
