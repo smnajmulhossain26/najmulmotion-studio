@@ -1,34 +1,47 @@
 # 🎬 NajmulMotion Studio
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/Version-1.1.0-brightgreen)](docs/ANIMATION-TYPES.md)
 [![Remotion](https://img.shields.io/badge/Remotion-4.0-blue)](https://www.remotion.dev)
 [![GSAP](https://img.shields.io/badge/GSAP-3.15-88ce02)](https://gsap.com)
+[![Three.js](https://img.shields.io/badge/Three.js-3D-black)](https://threejs.org)
 [![Piper TTS](https://img.shields.io/badge/Piper-TTS-orange)](https://github.com/rhasspy/piper)
 [![Rhubarb](https://img.shields.io/badge/Rhubarb-Lip--Sync-purple)](https://github.com/DanielSWolf/rhubarb-lip-sync)
 [![ffmpeg](https://img.shields.io/badge/ffmpeg-8.1-007808)](https://ffmpeg.org)
 
-**One open-source framework that turns a story into a finished animation video** — scenes, locked character sheets, voiceover, lip-sync, frame-by-frame character animation, captions and final render, all from code.
+**One open-source framework that turns a story into a finished animation video** — scenes, locked character sheets, voiceover, lip-sync, frame-by-frame character animation, captions and final render, all from code. **v1.1.0 adds every practical animation type**: 2D rig cartoons, whiteboard, kinetic typography, motion graphics, Rive, PixiJS particles, and real 3D scenes with Three.js / React Three Fiber / Babylon.js.
 
 Created by **SM Najmul Hossain** (Dhaka International University, CSE) — built so anyone can make story animation videos for YouTube, Facebook and Reels without a studio.
 
 ```
 Story ─► Scenes ─► Character Sheets ─► Voiceover ─► Lip-Sync ─► Animation ─► Render
          (JSON)     (locked design)     (Piper)      (Rhubarb)   (Remotion    (ffmpeg)
-                                                                    + GSAP)
+                                                                    + GSAP/3D)
 ```
+
+## 🎞️ Demo
+
+`examples/demo/najmulmotion-showcase.mp4` — the v1.1.0 showcase: locked 2D rig character, kinetic motion text, and a rotating 3D-style scene in one short clip. The original 8-second lip-sync demo is `examples/demo/najmulmotion-demo.mp4`.
 
 ## ✨ What's inside
 
 | Stage | Tool | What it does |
 |---|---|---|
 | Animation engine | **Remotion 4.0** | React components rendered frame-by-frame to MP4 |
-| Motion design | **GSAP 3.15**, anime.js 4.5, Motion 11, Lottie, Three.js | Easing, timelines, CSS/JS animation, 3D scenes |
-| Voiceover | **Piper TTS 1.9** | Offline neural voices, no API key |
+| Motion design | **GSAP 3.15**, anime.js 4.5, Motion 11, Lottie | Easing, timelines, CSS/JS animation |
+| 2D WebGL | **PixiJS 8.23**, **Rive runtime 2.60** | Particles, filters, state-machine animation |
+| 3D scenes | **Three.js**, **React Three Fiber 8.17 + drei**, **Babylon.js 9.40** | Stylised 3D rooms/props/camera, physics, PBR |
+| Voiceover | **Piper TTS 1.9** (incl. Bangla voice) | Offline neural voices, no API key |
 | Lip-sync | **Rhubarb Lip Sync 1.14** | Audio → mouth-shape cues (A–F + G/H/X) |
 | Subtitles | **faster-whisper 1.2** | Word-level timestamps for captions |
+| Cutouts | **rembg** (CPU) | Background removal, transparent characters |
 | Smart cuts | **Auto-Editor 31** | Silence removal, pacing |
 | Encode | **ffmpeg 8.1** | Final H.264/AAC master + download versions |
 | Style skills | claude-animation-skills (external, MIT) | Optional reel styles: Kurzgesagt, stick-figure, low-poly… |
+
+Which animation type should you pick? See the honest capability map:
+[`docs/ANIMATION-TYPES.md`](docs/ANIMATION-TYPES.md) ·
+Full toolchain: [`docs/TOOLS.md`](docs/TOOLS.md)
 
 ## 🚀 Quick start
 
@@ -40,7 +53,8 @@ npm run demo        # renders examples/demo/najmulmotion-demo.mp4
 npm run studio      # open Remotion Studio to preview/edit scenes
 ```
 
-Requirements: Node.js 18+, Python 3.10+, ffmpeg.
+Requirements: Node.js 18+, Python 3.10+, ffmpeg. Everything runs on CPU —
+no GPU needed for the core pipeline.
 
 ## 🧍 Character consistency rules (the heart of the framework)
 
@@ -60,18 +74,14 @@ See [`docs/CHARACTER-CONSISTENCY.md`](docs/CHARACTER-CONSISTENCY.md) and [`docs/
 2. Define each character once in a character sheet (see template).
 3. Generate voiceover per scene with Piper (or your own recorded/AI voice).
 4. Run Rhubarb on each voice file → mouth cues JSON.
-5. Build one Remotion composition per scene: rigged characters + backgrounds + captions timed to the voice.
+5. Build one Remotion composition per scene: rigged characters + backgrounds + captions timed to the voice. Add 3D inserts (R3F/Babylon), whiteboard strokes or kinetic type where the story needs them.
 6. Render with Remotion, encode masters with ffmpeg.
 
 Full walkthrough: [`docs/PIPELINE.md`](docs/PIPELINE.md) · Agent skill: [`SKILL.md`](SKILL.md)
 
-## 🎞️ Demo
-
-`examples/demo/najmulmotion-demo.mp4` — 8 seconds, 1280×720: the locked Najmul character walks in, talks with Rhubarb lip-sync to a Piper voice, blinks, idles and waves, with Bangla + English titles. Rendered entirely by this pipeline.
-
 ## ⚠️ Honest limits
 
-This is a code-driven 2D rig pipeline. It produces clean, consistent cartoon story videos (the style of many successful Bangla/English story channels), but it is **not** a hand-drawn studio pipeline like Gopal Bhar or Tom & Jerry — those use teams of animators drawing thousands of frames. What you get here: accurate locked characters, correct hands/legs/shape every frame, synced dialogue and fast turnaround from a written story.
+This is a code-driven pipeline. It produces clean, consistent cartoon story videos, whiteboard/kinetic explainers and stylised 3D inserts (the style of many successful Bangla/English story channels), but it is **not** a hand-drawn studio pipeline like Gopal Bhar or Tom & Jerry — those use teams of animators drawing thousands of frames — and it is not Pixar-style 3D character film or photoreal AI video, which need Blender artists / GPUs. What you get here: accurate locked characters, correct hands/legs/shape every frame, synced dialogue and fast turnaround from a written story. The full capability matrix is in [`docs/ANIMATION-TYPES.md`](docs/ANIMATION-TYPES.md).
 
 ## 🤝 Contributing
 
