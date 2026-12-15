@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+voices/*.onnx
+tools/rhubarb/
+tools/*.zip
+*.log
+.DS_Store
