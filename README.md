@@ -27,6 +27,8 @@ https://github.com/user-attachments/assets/5e83fc89-0292-4437-bc98-07b8d016734f
 
 `examples/demo/najmulmotion-showcase.mp4` — the v1.1.0 showcase: locked 2D rig character, kinetic motion text, and a rotating 3D-style scene in one short clip. The original 8-second lip-sync demo is `examples/demo/najmulmotion-demo.mp4`.
 
+🎬 Story demo (2:59): [Dui Bondhu, Ek Beton](examples/story-01/najmulmotion-story-01-720p.mp4) — full animated money-habit story made with NajmulMotion.
+
 ## 🎬 Effect presets (v1.2.0)
 
 19 parameterized Remotion presets in `src/effects/` — Orbit, Chat Takeover,
