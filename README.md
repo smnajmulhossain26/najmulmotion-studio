@@ -9,6 +9,11 @@
 [![Rhubarb](https://img.shields.io/badge/Rhubarb-Lip--Sync-purple)](https://github.com/DanielSWolf/rhubarb-lip-sync)
 [![ffmpeg](https://img.shields.io/badge/ffmpeg-8.1-007808)](https://ffmpeg.org)
 
+## ▶ Demo
+
+https://github.com/user-attachments/assets/5e83fc89-0292-4437-bc98-07b8d016734f
+
+
 **One open-source framework that turns a story into a finished animation video** — scenes, locked character sheets, voiceover, lip-sync, frame-by-frame character animation, captions and final render, all from code. **v1.1.0 adds every practical animation type**: 2D rig cartoons, whiteboard, kinetic typography, motion graphics, Rive, PixiJS particles, and real 3D scenes with Three.js / React Three Fiber / Babylon.js.
 
 Created by **SM Najmul Hossain** (Dhaka International University, CSE) — built so anyone can make story animation videos for YouTube, Facebook and Reels without a studio.
