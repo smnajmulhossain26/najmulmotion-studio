@@ -1,4 +1,4 @@
-# NajmulMotion Studio — Animation Video Production Skill (v1.1.0)
+# NajmulMotion Studio — Animation Video Production Skill (v1.2.0)
 
 Use this skill whenever Najmul gives a story and wants an animation video,
 or asks for cartoon/story/character animation in any style. One skill bundles
@@ -73,3 +73,18 @@ virality.
 talks with lip-sync, blinks, waves. Rebuild: `npm run demo`.
 `examples/demo/najmulmotion-showcase.mp4`: v1.1.0 showcase (2D rig + kinetic
 text + 3D-style scene).
+
+
+## Effect presets (v1.2.0)
+
+`src/effects/` holds 19 parameterized presets (Orbit, Chat Takeover, Frame
+Escape, Snap Zoom, Checklist Pop, Headline Stack, Zoom Portal, Growth
+Curve, Studio Reveal, B-roll Overlay, Paper Cutout, Dolly Zoom, Magazine
+Cover, Liquid Glass, Zoom Through Cut, Green Screen, Frame Break, Digital
+Zoom, Phone Mockup) plus `ListicleTemplate` — numbered glowing Bengali
+badge, tilted title pill, central demo card, karaoke caption with
+word-by-word orange underlines, hook tile-grid, benefit cards, single-color
+CTA. Dark navy dotted background, vivid orange accent, bold Bengali type.
+Catalogue + parameters: `docs/EFFECTS.md`. Demo:
+`examples/effects/effects-showcase.mp4`. When Najmul asks for a listicle /
+effects / explainer video, build it from these presets first.

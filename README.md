@@ -1,7 +1,7 @@
 # 🎬 NajmulMotion Studio
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.1.0-brightgreen)](docs/ANIMATION-TYPES.md)
+[![Version](https://img.shields.io/badge/Version-1.2.0-brightgreen)](docs/ANIMATION-TYPES.md)
 [![Remotion](https://img.shields.io/badge/Remotion-4.0-blue)](https://www.remotion.dev)
 [![GSAP](https://img.shields.io/badge/GSAP-3.15-88ce02)](https://gsap.com)
 [![Three.js](https://img.shields.io/badge/Three.js-3D-black)](https://threejs.org)
@@ -9,14 +9,7 @@
 [![Rhubarb](https://img.shields.io/badge/Rhubarb-Lip--Sync-purple)](https://github.com/DanielSWolf/rhubarb-lip-sync)
 [![ffmpeg](https://img.shields.io/badge/ffmpeg-8.1-007808)](https://ffmpeg.org)
 
-## ▶ Demo
-
-https://github.com/user-attachments/assets/5e83fc89-0292-4437-bc98-07b8d016734f
-
-🎬 Story demo (2:59): [Dui Bondhu, Ek Beton](examples/story-01/najmulmotion-story-01-720p.mp4) — full animated money-habit story made with NajmulMotion.
-
-
-**One open-source framework that turns a story into a finished animation video** — scenes, locked character sheets, voiceover, lip-sync, frame-by-frame character animation, captions and final render, all from code. **v1.1.0 adds every practical animation type**: 2D rig cartoons, whiteboard, kinetic typography, motion graphics, Rive, PixiJS particles, and real 3D scenes with Three.js / React Three Fiber / Babylon.js.
+**One open-source framework that turns a story into a finished animation video** — scenes, locked character sheets, voiceover, lip-sync, frame-by-frame character animation, captions and final render, all from code. **v1.2.0 adds a 19-effect preset library + listicle template** (orbit, snap zoom, chat takeover, growth curve, frame break… — see [`docs/EFFECTS.md`](docs/EFFECTS.md)); v1.1.0 added every practical animation type: 2D rig cartoons, whiteboard, kinetic typography, motion graphics, Rive, PixiJS particles, and real 3D scenes with Three.js / React Three Fiber / Babylon.js.
 
 Created by **SM Najmul Hossain** (Dhaka International University, CSE) — built so anyone can make story animation videos for YouTube, Facebook and Reels without a studio.
 
@@ -28,7 +21,20 @@ Story ─► Scenes ─► Character Sheets ─► Voiceover ─► Lip-Sync ─
 
 ## 🎞️ Demo
 
+`examples/effects/effects-showcase.mp4` — **v1.2.0: all 19 effect presets in ~45 seconds**, listicle style with Bengali badges and karaoke captions.
+
 `examples/demo/najmulmotion-showcase.mp4` — the v1.1.0 showcase: locked 2D rig character, kinetic motion text, and a rotating 3D-style scene in one short clip. The original 8-second lip-sync demo is `examples/demo/najmulmotion-demo.mp4`.
+
+## 🎬 Effect presets (v1.2.0)
+
+19 parameterized Remotion presets in `src/effects/` — Orbit, Chat Takeover,
+Frame Escape, Snap Zoom, Checklist Pop, Headline Stack, Zoom Portal,
+Growth Curve, Studio Reveal, B-roll Overlay, Paper Cutout, Dolly Zoom,
+Magazine Cover, Liquid Glass, Zoom Through Cut, Green Screen, Frame Break,
+Digital Zoom, Phone Mockup — plus the **listicle template system**
+(numbered glowing Bengali badge, tilted title pill, karaoke caption,
+hook tile-grid, benefit cards, CTA end card). Full catalogue:
+[`docs/EFFECTS.md`](docs/EFFECTS.md).
 
 ## ✨ What's inside
 
