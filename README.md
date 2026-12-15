@@ -21,6 +21,8 @@ Story ─► Scenes ─► Character Sheets ─► Voiceover ─► Lip-Sync ─
 
 ## 🎞️ Demo
 
+https://github.com/user-attachments/assets/5e83fc89-0292-4437-bc98-07b8d016734f
+
 `examples/effects/effects-showcase.mp4` — **v1.2.0: all 19 effect presets in ~45 seconds**, listicle style with Bengali badges and karaoke captions.
 
 `examples/demo/najmulmotion-showcase.mp4` — the v1.1.0 showcase: locked 2D rig character, kinetic motion text, and a rotating 3D-style scene in one short clip. The original 8-second lip-sync demo is `examples/demo/najmulmotion-demo.mp4`.
